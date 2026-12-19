@@ -1,0 +1,27 @@
+# Python / virtual environments
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+
+# Version control & editor files
+.git/
+.gitignore
+.vscode/
+.idea/
+
+# Docker & Liara build files
+Dockerfile
+.dockerignore
+liara.json
+
+# Non-runtime documentation and reports
+*.docx
+*.pdf
+DASHBOARD_IMPROVEMENTS.md
+
+# OS artifacts
+.DS_Store
+Thumbs.db
